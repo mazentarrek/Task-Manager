@@ -1,50 +1,48 @@
-# Welcome to your Expo app 👋
+# Chapter One Task Manager App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Overview
+This is a simple **Task Manager** app built with **React Native**.  
+It allows users to **add tasks**, **mark tasks as complete**, **delete tasks**, and view **task statistics**. The app demonstrates core React Native concepts such as components, props, state management, and user interaction.
 
-## Get started
+---
 
-1. Install dependencies
+## Features
+- **Add Task:** Users can type a task description and add it to the list.  
+- **Mark Task as Complete:** Tasks can be marked as completed with a visual distinction (strike-through text and colored checkbox).  
+- **Delete Task:** Users can remove tasks from the list.  
+- **Task List:** Displays all tasks with scrollable view.  
+- **Task Stats:** Shows the number of active (incomplete) and completed tasks.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## Installation & Setup
+### Prerequisites
+- Node.js installed
+- Expo CLI installed (`npm install -g expo-cli`)
+- A device or emulator to run the app
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+### Steps
+1. Clone the repository:
 ```bash
-npm run reset-project
-```
+git clone https://github.com/mazentarrek/Task-Manager.git
+cd task-manager
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+# Usages
 
-To learn more about developing your project with Expo, look at the following resources:
+##Usage
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+1. Open the app.
+2. Type a task in the input box.
+3. Press Add Task to add it to the list.
+4. Tap the checkbox to mark it as complete/incomplete.
+5. Tap the red X to delete a task.
+6. View task statistics at the top of the screen.
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+#Author
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Mazen Hanafy
+Chapter One React Native Tech Screen Submission
